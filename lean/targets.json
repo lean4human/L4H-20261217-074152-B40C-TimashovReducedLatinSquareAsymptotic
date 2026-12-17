@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-074152-B40C-TimashovReducedLatinSquareAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "57b7d9653f98fa5071921c515ef6ad28cf9b0641230835405c061dc8b2201f07",
+      "source": {
+        "revision": "488363cde78ef99142827050352fc4258001aba5",
+        "path": "README.md",
+        "sha256": "2119f0d6ad8c602e8071c4770f4b204648509bb16a3ca0c08ed2fc5233e141f8",
+        "authors": [
+          "A. N. Timashov"
+        ],
+        "locator": "A. N. Timashov (2002), DOI 10.1515/dma-2002-0502, as reproduced in Douglas S. Stones, The Many Formulae for the Number of Latin Rectangles, The Electronic Journal of Combinatorics 17 (2010), A1, printed and PDF p. 36, Conjecture 7.1, equation (19).",
+        "prior_credit": "A. N. Timashov proposed the conjecture in 2002. Douglas S. Stones reproduces it as Conjecture 7.1. Daniel Alex Mineev and Devin prove the corrected labelled-square count in Corollary 1.2 and credit Dilan Steven Mejia for proposing that corrected asymptotic and comparing its constant with Timashov’s. The corrected count and the conversion to reduced squares imply that the original ratio tends to a constant strictly greater than one, so the literature result disproves the original conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $R_n$ be the number of reduced Latin squares of order $n$. Timashov conjectured that the following limit holds as $n$ tends to infinity through the positive integers.\n\n$$\n\\lim_{n\\to\\infty}\\frac{R_n}{T_n}=1,\n\\qquad\nT_n=\\frac12(2\\pi)^{3n/2}\\exp\\!\\left(-2n^2+\\frac{3n}{2}-1\\right)n^{\\,n^2-n/2-1}.\n$$",
+          "title": "Timashov’s conjecture on the asymptotic count of reduced Latin squares",
+          "value": "The formal target fixes the multiplicative constant Timashov proposed and the count with both the first row and first column ordered. A formal verdict settles whether that constant gives relative error tending to zero."
+        },
+        "zh": {
+          "statement": "设 $R_n$ 为 $n$ 阶约化拉丁方的个数。Timashov 猜想，当 $n$ 取正整数并趋于无穷时，以下极限成立。\n\n$$\n\\lim_{n\\to\\infty}\\frac{R_n}{T_n}=1,\n\\qquad\nT_n=\\frac12(2\\pi)^{3n/2}\\exp\\!\\left(-2n^2+\\frac{3n}{2}-1\\right)n^{\\,n^2-n/2-1}.\n$$",
+          "title": "Timashov 关于约化拉丁方渐近计数的猜想",
+          "value": "形式化命题固定 Timashov 原猜想中的乘法常数，并明确计数对象的首行和首列均按顺序排列。形式化验证可判定该常数能否使相对误差趋于零。"
+        }
+      }
+    }
+  }
 }
